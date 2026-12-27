@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" role="img">
+<defs>
+<linearGradient id="rhythmBar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#8B7CFF"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#22345C"/></pattern>
+<filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1224"/><stop offset="1" stop-color="#070B16"/></linearGradient>
+<style>.mono{font-family:'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}.sans{font-family:'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}</style>
+</defs>
+
+  <rect x="1" y="1" width="558" height="298" rx="24" fill="url(#cardBg)" stroke="#1D2C4E" stroke-width="1.2"/>
+  <rect x="14" y="12" width="532" height="276" rx="16" fill="url(#dots)" opacity="0.28"/>
+  <g transform="translate(36 44)">
+    <circle cx="4" cy="-4" r="3.5" fill="#22D3EE"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="16" y="0" class="mono" font-size="10" font-weight="700" letter-spacing="2.2" fill="#93A8D8">WEEKLY RHYTHM</text>
+  </g>
+  <text x="524" y="44" text-anchor="end" class="mono" font-size="9" letter-spacing="1.4" fill="#5E729C">LAST 52 WEEKS</text>
+  <line x1="36" y1="59" x2="524" y2="59" stroke="#1E2D4E" stroke-width="1"/>
+  <line x1="36" y1="166.0" x2="524" y2="166.0" stroke="#1A2948" stroke-width="1" stroke-dasharray="2 5"/><line x1="36" y1="138.0" x2="524" y2="138.0" stroke="#1A2948" stroke-width="1" stroke-dasharray="2 5"/><line x1="36" y1="110.0" x2="524" y2="110.0" stroke="#1A2948" stroke-width="1" stroke-dasharray="2 5"/>
+  <line x1="36" y1="194" x2="524" y2="194" stroke="#22345C" stroke-width="1"/>
+  <rect x="36.0" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="32.9" dur="0.9s" begin="0.080s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="161.1" dur="0.9s" begin="0.080s" fill="freeze"/>
+    </rect><rect x="45.4" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="59.8" dur="0.9s" begin="0.092s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="134.2" dur="0.9s" begin="0.092s" fill="freeze"/>
+    </rect><rect x="54.8" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="34.9" dur="0.9s" begin="0.104s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="159.1" dur="0.9s" begin="0.104s" fill="freeze"/>
+    </rect><rect x="64.2" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="47.1" dur="0.9s" begin="0.116s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="146.9" dur="0.9s" begin="0.116s" fill="freeze"/>
+    </rect><rect x="73.5" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="39.0" dur="0.9s" begin="0.128s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="155.0" dur="0.9s" begin="0.128s" fill="freeze"/>
+    </rect><rect x="82.9" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="50.1" dur="0.9s" begin="0.140s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="143.9" dur="0.9s" begin="0.140s" fill="freeze"/>
+    </rect><rect x="92.3" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="27.3" dur="0.9s" begin="0.152s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="166.7" dur="0.9s" begin="0.152s" fill="freeze"/>
+    </rect><rect x="101.7" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="26.1" dur="0.9s" begin="0.164s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="167.9" dur="0.9s" begin="0.164s" fill="freeze"/>
+    </rect><rect x="111.1" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="30.0" dur="0.9s" begin="0.176s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="164.0" dur="0.9s" begin="0.176s" fill="freeze"/>
+    </rect><rect x="120.5" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="24.9" dur="0.9s" begin="0.188s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="169.1" dur="0.9s" begin="0.188s" fill="freeze"/>
+    </rect><rect x="129.8" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="28.2" dur="0.9s" begin="0.200s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="165.8" dur="0.9s" begin="0.200s" fill="freeze"/>
+    </rect><rect x="139.2" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="22.2" dur="0.9s" begin="0.212s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="171.8" dur="0.9s" begin="0.212s" fill="freeze"/>
+    </rect><rect x="148.6" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="21.2" dur="0.9s" begin="0.224s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="172.8" dur="0.9s" begin="0.224s" fill="freeze"/>
+    </rect><rect x="158.0" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="16.4" dur="0.9s" begin="0.236s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="177.6" dur="0.9s" begin="0.236s" fill="freeze"/>
+    </rect><rect x="167.4" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="12.5" dur="0.9s" begin="0.248s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="181.5" dur="0.9s" begin="0.248s" fill="freeze"/>
+    </rect><rect x="176.8" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="11.5" dur="0.9s" begin="0.260s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="182.5" dur="0.9s" begin="0.260s" fill="freeze"/>
+    </rect><rect x="186.2" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="18.1" dur="0.9s" begin="0.272s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="175.9" dur="0.9s" begin="0.272s" fill="freeze"/>
+    </rect><rect x="195.5" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="11.9" dur="0.9s" begin="0.284s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="182.1" dur="0.9s" begin="0.284s" fill="freeze"/>
+    </rect><rect x="204.9" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="17.9" dur="0.9s" begin="0.296s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="176.1" dur="0.9s" begin="0.296s" fill="freeze"/>
+    </rect><rect x="214.3" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="12.5" dur="0.9s" begin="0.308s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="181.5" dur="0.9s" begin="0.308s" fill="freeze"/>
+    </rect><rect x="223.7" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="19.7" dur="0.9s" begin="0.320s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="174.3" dur="0.9s" begin="0.320s" fill="freeze"/>
+    </rect><rect x="233.1" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="13.2" dur="0.9s" begin="0.332s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="180.8" dur="0.9s" begin="0.332s" fill="freeze"/>
+    </rect><rect x="242.5" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="5.5" dur="0.9s" begin="0.344s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="188.5" dur="0.9s" begin="0.344s" fill="freeze"/>
+    </rect><rect x="251.8" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="12.9" dur="0.9s" begin="0.356s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="181.1" dur="0.9s" begin="0.356s" fill="freeze"/>
+    </rect><rect x="261.2" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="15.4" dur="0.9s" begin="0.368s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="178.6" dur="0.9s" begin="0.368s" fill="freeze"/>
+    </rect><rect x="270.6" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="18.7" dur="0.9s" begin="0.380s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="175.3" dur="0.9s" begin="0.380s" fill="freeze"/>
+    </rect><rect x="280.0" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="16.9" dur="0.9s" begin="0.392s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="177.1" dur="0.9s" begin="0.392s" fill="freeze"/>
+    </rect><rect x="289.4" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="28.2" dur="0.9s" begin="0.404s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="165.8" dur="0.9s" begin="0.404s" fill="freeze"/>
+    </rect><rect x="298.8" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="25.7" dur="0.9s" begin="0.416s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="168.3" dur="0.9s" begin="0.416s" fill="freeze"/>
+    </rect><rect x="308.2" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="13.6" dur="0.9s" begin="0.428s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="180.4" dur="0.9s" begin="0.428s" fill="freeze"/>
+    </rect><rect x="317.5" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="18.1" dur="0.9s" begin="0.440s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="175.9" dur="0.9s" begin="0.440s" fill="freeze"/>
+    </rect><rect x="326.9" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="8.4" dur="0.9s" begin="0.452s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="185.6" dur="0.9s" begin="0.452s" fill="freeze"/>
+    </rect><rect x="336.3" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="34.3" dur="0.9s" begin="0.464s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="159.7" dur="0.9s" begin="0.464s" fill="freeze"/>
+    </rect><rect x="345.7" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="25.1" dur="0.9s" begin="0.476s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="168.9" dur="0.9s" begin="0.476s" fill="freeze"/>
+    </rect><rect x="355.1" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="9.0" dur="0.9s" begin="0.488s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="185.0" dur="0.9s" begin="0.488s" fill="freeze"/>
+    </rect><rect x="364.5" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="28.8" dur="0.9s" begin="0.500s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="165.2" dur="0.9s" begin="0.500s" fill="freeze"/>
+    </rect><rect x="373.8" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="32.9" dur="0.9s" begin="0.512s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="161.1" dur="0.9s" begin="0.512s" fill="freeze"/>
+    </rect><rect x="383.2" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="21.2" dur="0.9s" begin="0.524s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="172.8" dur="0.9s" begin="0.524s" fill="freeze"/>
+    </rect><rect x="392.6" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="41.9" dur="0.9s" begin="0.536s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="152.1" dur="0.9s" begin="0.536s" fill="freeze"/>
+    </rect><rect x="402.0" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="28.4" dur="0.9s" begin="0.548s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="165.6" dur="0.9s" begin="0.548s" fill="freeze"/>
+    </rect><rect x="411.4" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="33.7" dur="0.9s" begin="0.560s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="160.3" dur="0.9s" begin="0.560s" fill="freeze"/>
+    </rect><rect x="420.8" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="49.3" dur="0.9s" begin="0.572s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="144.7" dur="0.9s" begin="0.572s" fill="freeze"/>
+    </rect><rect x="430.2" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="62.9" dur="0.9s" begin="0.584s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="131.1" dur="0.9s" begin="0.584s" fill="freeze"/>
+    </rect><rect x="439.5" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="66.2" dur="0.9s" begin="0.596s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="127.8" dur="0.9s" begin="0.596s" fill="freeze"/>
+    </rect><rect x="448.9" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="75.6" dur="0.9s" begin="0.608s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="118.4" dur="0.9s" begin="0.608s" fill="freeze"/>
+    </rect><rect x="458.3" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="59.6" dur="0.9s" begin="0.620s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="134.4" dur="0.9s" begin="0.620s" fill="freeze"/>
+    </rect><rect x="467.7" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="89.4" dur="0.9s" begin="0.632s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="104.6" dur="0.9s" begin="0.632s" fill="freeze"/>
+    </rect><rect x="477.1" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="79.7" dur="0.9s" begin="0.644s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="114.3" dur="0.9s" begin="0.644s" fill="freeze"/>
+    </rect><rect x="486.5" y="194" width="5.8" height="0" rx="2.9" fill="#22D3EE" opacity="1">
+      <animate attributeName="height" from="0" to="112.0" dur="0.9s" begin="0.656s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="82.0" dur="0.9s" begin="0.656s" fill="freeze"/>
+    </rect><rect x="495.8" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="51.2" dur="0.9s" begin="0.668s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="142.8" dur="0.9s" begin="0.668s" fill="freeze"/>
+    </rect><rect x="505.2" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="37.6" dur="0.9s" begin="0.680s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="156.4" dur="0.9s" begin="0.680s" fill="freeze"/>
+    </rect><rect x="514.6" y="194" width="5.8" height="0" rx="2.9" fill="url(#rhythmBar)" opacity="0.82">
+      <animate attributeName="height" from="0" to="19.3" dur="0.9s" begin="0.692s" fill="freeze"/>
+      <animate attributeName="y" from="194" to="174.7" dur="0.9s" begin="0.692s" fill="freeze"/>
+    </rect>
+  <line x1="36" y1="214" x2="524" y2="214" stroke="#1E2D4E" stroke-width="1"/>
+  <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.7s" fill="freeze"/>
+      <text x="117.3" y="250" text-anchor="middle" class="sans" font-size="25" font-weight="800" fill="#22D3EE">40</text>
+      <text x="117.3" y="267" text-anchor="middle" class="mono" font-size="7.8" font-weight="700" letter-spacing="1.2" fill="#8FA4CE">CURRENT STREAK · DAYS</text>
+    </g><g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.82s" fill="freeze"/>
+      <text x="280.0" y="250" text-anchor="middle" class="sans" font-size="25" font-weight="800" fill="#8B7CFF">90</text>
+      <text x="280.0" y="267" text-anchor="middle" class="mono" font-size="7.8" font-weight="700" letter-spacing="1.2" fill="#8FA4CE">LONGEST STREAK · DAYS</text>
+    </g><g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.94s" fill="freeze"/>
+      <text x="442.7" y="250" text-anchor="middle" class="sans" font-size="25" font-weight="800" fill="#34D399">545</text>
+      <text x="442.7" y="267" text-anchor="middle" class="mono" font-size="7.8" font-weight="700" letter-spacing="1.2" fill="#8FA4CE">PEAK WEEK · CONTRIBS</text>
+    </g>
+</svg>
