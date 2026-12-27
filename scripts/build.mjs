@@ -85,14 +85,14 @@ function button(id, label, href, primary) {
     text(w / 2, 26, label, { size: 16, fill: primary ? t.page : t.ink, weight: 500, track: 0, anchor: 'middle' }), false);
   return pic(`b-${id}`, label, String(w), href);
 }
-row(button('site', 'Explore the site', SITE, true), button('anen', 'ANEN Builds', 'https://anenbuilds.com'), button('in', 'LinkedIn', 'https://linkedin.com/in/enisgjinii'), button('mail', 'Email me', 'mailto:hello@enis.dev'));
+row(button('site', 'Explore the site', SITE, true), button('anen', 'ANEN Builds', 'https://anenbuilds.com'), button('in', 'LinkedIn', 'https://linkedin.com/in/enisgjinii'), button('start', 'Start a project', 'https://anenbuilds.com'));
 
-save('stats', 1200, 200, '76 public repositories, 8,700+ contributions in a year, 25+ live demos and sites', (t) =>
-  [['76', 'Public repositories'], ['8,700+', 'Contributions · 12 months'], ['25+', 'Live sites and demos'], ['6', 'Services, one engineer']]
+save('stats', 1200, 200, '76 public repositories, 8,700+ contributions in a year, 40+ live demos and sites', (t) =>
+  [['76', 'Public repositories'], ['8,700+', 'Contributions · 12 months'], ['40+', 'Projects shown'], ['6', 'Services, one engineer']]
     .map(([n, l], i) =>
       `${i ? `<path d="M${i * 300} 30V170" stroke="${t.line}" stroke-width="2"/>` : ''}${text(i * 300 + 150, 108, n, { size: 70, fill: t.ink, weight: 800, track: -0.045, anchor: 'middle', cls: `up d${i}` })}${caps(i * 300 + 150, 152, l, t.sub, { anchor: 'middle', size: 13 })}`)
     .join(''));
-row(pic('stats', '76 public repositories, 8,700+ contributions in the last 12 months, 25+ live sites and demos', '100%'));
+row(pic('stats', '76 public repositories, 8,700+ contributions in the last 12 months, 40+ projects shown', '100%'));
 
 save('marquee', 1200, 150, 'Technology: TypeScript, React, Next.js, Three.js and more', (t) => {
   const strip = (words, y, size, fill, cls) => {
@@ -187,6 +187,13 @@ cards(platforms);
 heading('web', '05', 'Web experiments', 'Concepts and launch pages');
 minis(concepts);
 
+// Screenshots of projects run locally (their hosted demos are offline).
+const lab = JSON.parse(fs.readFileSync(path.join(root, 'data/lab.json')));
+if (lab.length) {
+  heading('lab', '', 'From the lab', 'More builds, straight from the code');
+  minis(lab.map((p) => [p.img, p.title, p.line, 'Concept', `${GH}/${p.repo}`]));
+}
+
 heading('services', '06', 'What I do', 'From first screen to server');
 save('services', 1200, 600, 'Services: 3D configurators, commerce, platforms, AI and automation, mobile apps, care after launch', (t) =>
   [
@@ -243,15 +250,61 @@ md.push(table('More 3D and storefront work', [
   ['TheStitch', 'WordPress themes and plugins', 'PHP, JavaScript', repo('THESTITCH')],
 ]));
 
-save('contact', 1200, 380, "Let's build something. hello@enis.dev", (t) =>
+save('contact', 1200, 380, "Let's build something. Start a project", (t) =>
   `<rect width="1200" height="380" fill="${t.ink}"/>` +
   text(600, 160, 'Let’s build something.', { size: 86, fill: t.bg, weight: 800, track: -0.045, anchor: 'middle', cls: 'up' }) +
   text(600, 222, 'Have a product that doesn’t fit a template?', { size: 26, fill: t.bg, weight: 400, anchor: 'middle' }) +
   `<rect x="440" y="265" width="320" height="64" rx="32" fill="${t.bg}"/>` +
-  text(600, 306, 'hello@enis.dev →', { size: 26, fill: t.ink, weight: 600, anchor: 'middle' }), false);
-row(pic('contact', "Let's build something. Email hello@enis.dev", '100%', 'mailto:hello@enis.dev'));
+  text(600, 306, 'Start a project →', { size: 26, fill: t.ink, weight: 600, anchor: 'middle' }), false);
+row(pic('contact', "Let's build something. Start a project at ANEN Builds", '100%', 'https://anenbuilds.com'));
 
 // Version each image URL by content, so GitHub and browsers never show stale art.
 const stamp = (file) => createHash('sha1').update(fs.readFileSync(path.join(out, file))).digest('hex').slice(0, 8);
+// Website data: every public repository, curated copy where we have it.
+const repos = JSON.parse(fs.readFileSync(path.join(root, 'data/repos.json')));
+// Repositories that track env-style files: link the running site only, never the code.
+const hideCode = new Set(['SnackAura', 'nuhi-gartenbau', 'tf-schwimmbadbau', 'skafshop', 'Packiure-Ecom-Rolodex-Design-Sept-30', 'ConfigureX', 'FivSync']);
+const norm = (u) => (u || '').replace(/\/$/, '');
+const curated = new Map();
+const add = (img, title, line, tech, kind, url, cat) => {
+  const repo = repos.find((r) => r.name !== 'enisgjinii' && norm(r.homepageUrl) === norm(url) || url === `${GH}/${r.name}`);
+  if (repo && !curated.has(repo.name)) curated.set(repo.name, { img, title, line, tech, kind, url, cat });
+};
+add('mimic', 'Project Mimic', '3D glass doors and windows with pricing and checkout', 'Next.js · Three.js', 'Live', `${GH}/project-mimic`, '3D');
+for (const [i, t, l, tech, k, u] of large) add(i, t, l, tech, k, u, '3D');
+for (const [i, t, l, k, u] of small) add(i, t, l, '', k, u, '3D');
+for (const [i, t, l, tech, k, u] of platforms) add(i, t, l, tech, k, u, /Shopify/.test(tech) ? 'Commerce' : 'Platforms');
+for (const [i, t, l, k, u] of concepts) add(i, t, l, '', k, u, 'Web');
+for (const p of lab) if (!curated.has(p.repo)) curated.set(p.repo, { img: p.img, title: p.title, line: p.line, tech: p.tech, kind: 'Concept', url: '', cat: p.cat || '3D' });
+const category = (r) => {
+  const t = `${r.name} ${r.description}`.toLowerCase();
+  if (/shopify|theme|wix|commerce|storefront/.test(t)) return 'Commerce';
+  if (/3d|configurator|customiz|\bar\b|ar\.js/.test(t)) return '3D';
+  if (/scraper|extension|mcp|tool|extractor|finance/.test(t)) return 'Tools';
+  if (/platform|booking|app|console/.test(t)) return 'Platforms';
+  return 'Web';
+};
+const order = [...curated.keys()];
+const projects = repos
+  .filter((r) => r.name !== 'enisgjinii')
+  .map((r) => {
+    const c = curated.get(r.name) || {};
+    const desc = r.description || 'Repository on GitHub';
+    const short = desc.split(/ — |(?<=\.) /)[0];
+    return {
+      title: c.title || r.name.replace(/^theme_export__|__.*$/g, '').replace(/[-_]+/g, ' ').trim(),
+      line: c.line || (short.length > 110 ? `${short.slice(0, 107).trim()}…` : short),
+      tech: c.tech || r.primaryLanguage?.name || '',
+      kind: c.kind || '',
+      cat: c.cat || category(r),
+      img: c.img || '',
+      url: c.url && c.url !== `${GH}/${r.name}` ? c.url : '',
+      code: hideCode.has(r.name) ? '' : `${GH}/${r.name}`,
+      rank: order.includes(r.name) ? order.indexOf(r.name) : 999,
+    };
+  })
+  .sort((a, b) => a.rank - b.rank || a.title.localeCompare(b.title));
+fs.writeFileSync(path.join(root, 'docs/data.js'), `window.PROJECTS = ${JSON.stringify(projects)};\n`);
+row(button('all', `Browse all ${projects.length} projects`, `${SITE}#library`, true));
 fs.writeFileSync(path.join(root, 'README.md'), md.join('\n').replace(/\/assets\/([\w-]+\.svg)/g, (m, f) => `${m}?v=${stamp(f)}`));
 console.log(`built ${fs.readdirSync(out).length} assets`);

@@ -7,209 +7,111 @@
 <meta name="description" content="Full-stack engineer and founder of ANEN Builds. 3D configurators, commerce and business software.">
 <meta property="og:title" content="Enis Gjini — Complex products. Made simple.">
 <meta property="og:image" content="https://enisgjinii.github.io/enisgjinii/img/mimic.jpg">
-<meta name="color-scheme" content="dark">
-<style>
-  :root{--ink:#fff;--sub:#8f8f8f;--card:#111;--blue:#fff;--hue:linear-gradient(#fff,#fff)}
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{background:#000;color:var(--ink);font:400 17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  a{color:var(--blue);text-decoration:none}
-  a:hover{text-decoration:underline}
-  a:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
-  img{display:block;max-width:100%;height:auto}
-  nav{position:fixed;inset:0 0 auto;z-index:10;height:52px;background:rgba(0,0,0,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
-  nav div{max-width:1024px;height:100%;margin:auto;padding:0 22px;display:flex;align-items:center;gap:30px;font-size:13px}
-  nav b{margin-right:auto;font-size:17px;letter-spacing:-.02em}
-  nav a{color:#d4d4d4}
-  .pill{display:inline-block;background:#fff;color:#000!important;border-radius:999px;padding:11px 22px;font-size:17px}
-  .pill:hover{background:#d4d4d4;text-decoration:none}
-  nav .pill{padding:4px 13px;font-size:12px}
-  h1,h2,h3{font-weight:700;letter-spacing:-.035em;line-height:1.06;text-wrap:balance}
-  h1{font-size:clamp(46px,9.5vw,128px);letter-spacing:-.045em}
-  h2{font-size:clamp(36px,6.4vw,80px)}
-  h3{font-size:clamp(24px,3vw,36px)}
-  .hue{background:var(--hue);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .lead{color:var(--sub);font-size:clamp(19px,2.2vw,26px);line-height:1.38;letter-spacing:-.01em;max-width:700px;margin:24px auto 0;text-wrap:balance}
-  .wrap{max-width:1160px;margin:auto;padding:0 22px}
-  .center{text-align:center}
-  .links{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:center;align-items:center;margin-top:30px;font-size:19px}
-
-  .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:100px 22px 60px;text-align:center}
-  .window{border-radius:22px;overflow:hidden;background:var(--card);border:1px solid rgba(255,255,255,.14);box-shadow:0 60px 140px -40px rgba(255,255,255,.18)}
-  .stage{perspective:1400px;padding:0 22px 140px}
-  .stage .window{max-width:1160px;margin:auto;transform-origin:50% 0}
-
-  .statement{max-width:980px;margin:auto;padding:120px 22px;font-size:clamp(30px,4.6vw,58px);font-weight:600;letter-spacing:-.03em;line-height:1.18}
-
-  /* Showcase: stacked by default, pinned and cross-faded on large screens. */
-  .show{padding:40px 22px}
-  .scene{max-width:1160px;margin:0 auto 90px;display:grid;gap:26px}
-  .scene .copy p{color:var(--sub);margin:12px 0 14px;font-size:19px;max-width:420px}
-  .scene .eyebrow{font-size:14px;font-weight:600;margin-bottom:8px}
-  @media (min-width:900px) and (prefers-reduced-motion:no-preference){
-    .js .show{position:relative;height:100svh;min-height:640px;padding:0;overflow:hidden}
-    .js .scene{position:absolute;inset:0;margin:auto;padding:52px 22px 0;grid-template-columns:4fr 7fr;align-items:center;gap:56px;height:100%}
-  }
-
-  .head{padding:110px 22px 46px;text-align:center}
-  .rail{display:flex;gap:22px;padding:0 max(22px,calc((100vw - 1160px)/2));overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-  .rail article{flex:0 0 min(600px,84vw);scroll-snap-align:center;background:var(--card);border-radius:30px;padding:34px 0 0 34px;overflow:hidden}
-  .rail p{color:var(--sub);margin:8px 34px 10px 0}
-  .rail .shot{margin-top:26px;aspect-ratio:16/10;border-radius:18px 0 0 0;overflow:hidden}
-  .rail img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .7s cubic-bezier(.16,1,.3,1)}
-  .rail article:hover img{transform:scale(1.04)}
-
-  .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
-  .bento>div{background:var(--card);border-radius:30px;padding:36px;min-height:270px;display:flex;flex-direction:column;justify-content:flex-end;grid-column:span 2;position:relative;overflow:hidden}
-  .bento>div.w4{grid-column:span 4}
-  .bento p{color:var(--sub);margin-top:8px}
-  .bento .num{font-size:clamp(56px,7vw,96px);font-weight:700;letter-spacing:-.05em;line-height:1;margin-bottom:auto;font-variant-numeric:tabular-nums}
-  @media (max-width:800px){.bento>div,.bento>div.w4{grid-column:1/-1;min-height:220px}nav a:not(.pill){display:none}}
-
-  .end{padding:170px 22px 120px}
-  footer{border-top:1px solid #2a2a2a;color:var(--sub);font-size:12px;padding:22px;text-align:center}
-</style>
+<script>document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<nav><div>
-  <b>Enis Gjini</b>
-  <a href="#work">Work</a><a href="#more">Gallery</a><a href="#skills">Expertise</a>
-  <a class="pill" href="mailto:hello@enis.dev">Contact</a>
-</div></nav>
+<nav><div class="in">
+  <a href="#top"><b>Enis Gjini</b></a><span style="margin-right:auto"></span>
+  <a class="hide" href="#work">Work</a><a class="hide" href="#platforms">Platforms</a><a class="hide" href="#skills">Expertise</a><a href="#library">All projects</a>
+  <button id="open-palette" aria-label="Search projects">Search <kbd>⌘K</kbd></button>
+  <button id="theme" aria-label="Switch light or dark">◐</button>
+  <a class="pill hide" href="https://linkedin.com/in/enisgjinii">Contact</a>
+</div><div id="progress"></div></nav>
 
-<main>
+<main id="top">
 <header class="hero">
-  <h1><span class="line">Complex products.</span><br><span class="hue rise">Made simple.</span></h1>
+  <h1><span class="line">Complex products.</span><br><span class="line">Made simple.</span></h1>
   <p class="lead rise">I’m Enis, a full-stack engineer and the founder of ANEN Builds. I make 3D configurators, commerce platforms and business software.</p>
-  <p class="links rise"><a class="pill" href="#work">See the work</a><a href="https://github.com/enisgjinii">GitHub ›</a><a href="https://linkedin.com/in/enisgjinii">LinkedIn ›</a></p>
+  <div class="row rise"><a class="pill magnet" href="#work">See the work</a><a class="pill ghost magnet" href="#library">All projects</a></div>
 </header>
 
-<div class="stage"><div class="window" id="device"><img src="img/mimic.jpg" width="1280" height="800" alt="Project Mimic: a glass wardrobe door shown in a furnished room, with configuration controls"></div></div>
+<div class="wall" id="wall" aria-hidden="true"></div>
 
-<p class="statement" id="statement">Great software should feel obvious. The hard part happens underneath: geometry, pricing rules, checkout, data. I take care of all of it, so your customer only sees the product.</p>
-
-<section class="show" id="work">
-  <article class="scene">
-    <div class="copy"><p class="eyebrow hue">Project Mimic</p><h2>Your door. In your room.</h2><p>A 3D glass door and window configurator with live pricing, PDF quotes, admin tools and Wix checkout.</p><a href="https://github.com/enisgjinii/project-mimic">View the code ›</a></div>
-    <div class="window"><img src="img/mimic.jpg" width="1280" height="800" alt="Project Mimic configurator"></div>
-  </article>
-  <article class="scene">
-    <div class="copy"><p class="eyebrow hue">Grill King</p><h2>To the millimetre.</h2><p>Gazebos and outdoor kitchens, configured in 3D with dimensions, finishes and a quote flow.</p><a href="https://grillkingbbqs-and-pergola.vercel.app">Try it ›</a></div>
-    <div class="window"><img src="img/grill.jpg" width="1280" height="800" alt="Outdoor gazebo configurator with measurements" loading="lazy"></div>
-  </article>
-  <article class="scene">
-    <div class="copy"><p class="eyebrow hue">Box Studio</p><h2>Packaging, unfolded.</h2><p>Foldable luxury boxes with designs, sizes, print finishes, pricing and Shopify checkout.</p><a href="https://box-customization-tool.vercel.app">Try it ›</a></div>
-    <div class="window"><img src="img/box.jpg" width="1280" height="800" alt="3D box configurator with an open black box" loading="lazy"></div>
-  </article>
-  <article class="scene">
-    <div class="copy"><p class="eyebrow hue">Charm Studio</p><h2>Turn it in your hand.</h2><p>A jewellery configurator with real-time metal, sizing, letters and price breakdown.</p><a href="https://3d-jewelry-configurator.vercel.app">Try it ›</a></div>
-    <div class="window"><img src="img/jewel.jpg" width="1280" height="800" alt="Gold bangle configurator" loading="lazy"></div>
-  </article>
+<section class="zoom" id="zoom">
+  <figure><img src="img/mimic.jpg" width="1280" height="800" alt="Project Mimic: a glass wardrobe door in a furnished room, with configuration controls"></figure>
+  <a class="cap" href="https://github.com/enisgjinii/project-mimic">Project Mimic · 3D glass doors ›</a>
 </section>
 
-<section id="more">
-  <div class="head"><h2>Beyond the configurator.</h2><p class="lead">Platforms that run the whole business.</p></div>
-  <div class="rail">
-    <article><h3>Salonza</h3><p>Booking for salons, barbers and clinics. Mobile app, web and backend.</p><a href="https://www.salonzaapp.com">Visit ›</a><div class="shot"><img src="img/salonza.jpg" alt="Salonza website" loading="lazy"></div></article>
-    <article><h3>Novodach</h3><p>Steel balconies, designed in 3D and priced online.</p><a href="https://novodach.de">Visit ›</a><div class="shot"><img src="img/novodach.jpg" alt="Novodach website" loading="lazy"></div></article>
-    <article><h3>ANEN Builds</h3><p>My studio: public website and a private business console.</p><a href="https://anenbuilds.com">Visit ›</a><div class="shot"><img src="img/anen.jpg" alt="ANEN Builds website" loading="lazy"></div></article>
-  </div>
+<p class="statement" id="statement">Great software should feel obvious. The hard part happens underneath: geometry, pricing rules, checkout and data. I take care of all of it, so your customer only sees the product.</p>
+
+<section class="gallery" id="work">
+  <div class="head"><h2>Configurators.</h2><p class="lead">Keep scrolling. Tap any one for a closer look.</p></div>
+  <div class="track" id="track"></div>
 </section>
+
+<section id="platforms">
+  <div class="head"><h2>Running real<br>businesses.</h2></div>
+  <div class="stack" id="stack"></div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div>TypeScript · React · Next.js · Three.js · React Three Fiber · Node.js · PHP · Laravel · Shopify · </div>
+</div>
+<div class="marquee" aria-hidden="true" style="padding-top:0">
+  <div class="alt">Supabase · PostgreSQL · MySQL · Expo · Astro · Babylon.js · WebGL · Liquid · Docker · GSAP · </div>
+</div>
 
 <section id="skills">
-  <div class="head"><h2>One engineer.<br><span class="hue">The whole stack.</span></h2></div>
+  <div class="head"><h2>One engineer.<br>The whole stack.</h2></div>
   <div class="wrap bento">
-    <div class="w4"><div class="num hue">3D</div><h3>Real-time, in the browser.</h3><p>Three.js, React Three Fiber, Babylon.js, WebGL, glTF.</p></div>
-    <div><div class="num" data-count="76">76</div><h3>Public repositories.</h3><p>Products, themes, concepts and tools.</p></div>
-    <div><div class="num"><span data-count="8700">8,700</span>+</div><h3>Contributions.</h3><p>On GitHub in the year to December 2026.</p></div>
-    <div class="w4"><h3>Commerce that handles the hard rules.</h3><p>Shopify and Liquid, WooCommerce, Wix, custom pricing, checkout and quoting.</p></div>
-    <div class="w4"><h3>Platforms, end to end.</h3><p>TypeScript, React, Next.js, Expo, Node.js, PHP, Laravel, PostgreSQL, MySQL, Supabase, Docker.</p></div>
-    <div><h3 class="hue">Intelligence, built in.</h3><p>AI assistants, automation and agent tooling.</p></div>
+    <div class="w4"><div class="cube" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="big">3D</div><h3>Real-time, in the browser.</h3><p>Three.js, React Three Fiber, Babylon.js, WebGL, glTF.</p></div>
+    <div><div class="big" data-count="76">76</div><h3>Public repositories.</h3><p>Products, themes, concepts and tools.</p></div>
+    <div><div class="big"><span data-count="8700">8,700</span>+</div><h3>Contributions.</h3><p>On GitHub in the year to December 2026.</p></div>
+    <div class="w4"><svg class="dial" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" opacity=".15"/><circle class="draw" cx="60" cy="60" r="52" transform="rotate(-90 60 60)"/></svg><h3>Commerce that handles the hard rules.</h3><p>Shopify and Liquid, WooCommerce, Wix, custom pricing, checkout and quoting.</p></div>
+    <div class="w3"><h3>Platforms, end to end.</h3><p>Next.js, Node.js, PHP, Laravel, PostgreSQL, MySQL, Supabase, Docker.</p></div>
+    <div class="w3"><h3>Mobile apps.</h3><p>Expo and React Native, connected to the web.</p></div>
+    <div class="w3"><h3>Intelligence, built in.</h3><p>AI assistants, automation, MCP servers and agent tooling.</p></div>
+    <div class="w3"><h3>Still there after launch.</h3><p>Support, performance work and new features.</p></div>
   </div>
 </section>
 
-<section class="end center">
-  <h2>Let’s build something.</h2>
+<section>
+  <div class="head"><h2>How I work.</h2></div>
+  <ol class="process"><div class="rail"><i></i></div>
+    <li><b>1</b><div><h3>Understand.</h3><p>The product, the rules behind it and the customer who will use it.</p></div></li>
+    <li><b>2</b><div><h3>Design.</h3><p>Flows and screens you can click before anything expensive is built.</p></div></li>
+    <li><b>3</b><div><h3>Build.</h3><p>Small releases you can test early.</p></div></li>
+    <li><b>4</b><div><h3>Ship.</h3><p>Launch, measure and keep improving.</p></div></li>
+  </ol>
+</section>
+
+<section id="library">
+  <div class="head"><h2>Everything.</h2><p class="lead">Projects and repositories, searchable.</p></div>
+  <div class="wrap">
+    <div class="tools"><div class="seg" id="filters" role="group" aria-label="Filter projects"></div><input id="q" type="search" placeholder="Search projects" aria-label="Search projects"></div>
+    <p id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <div class="row"><button class="pill ghost" id="more">Show more</button></div>
+    <noscript><p class="lead" style="text-align:center"><a href="https://github.com/enisgjinii?tab=repositories">Browse the repositories on GitHub ›</a></p></noscript>
+  </div>
+</section>
+
+<section class="wrap" style="max-width:860px">
+  <div class="head"><h2>Questions.</h2></div>
+  <details><summary>What do you build?</summary><p>3D product configurators, online shops, booking and business platforms, mobile apps and automation tools.</p></details>
+  <details><summary>Where are you based?</summary><p>Kosovo. I work with teams worldwide.</p></details>
+  <details><summary>Can you add a configurator to an existing shop?</summary><p>Yes. Several projects here connect to Shopify, WooCommerce or Wix.</p></details>
+  <details><summary>Do you help after launch?</summary><p>Yes: support, performance work and new features.</p></details>
+  <details><summary>What do “Live”, “Concept” and “Tool” mean?</summary><p>Live is in real use. Concept is a demo or proposal, not an official product of the brand shown. Tool is software for building or operating things.</p></details>
+</section>
+
+<section class="end">
+  <h2>Let’s build<br>something.</h2>
   <p class="lead">Have a product that doesn’t fit a template? I’m open to select projects and long-term work.</p>
-  <p class="links"><a class="pill" href="mailto:hello@enis.dev">hello@enis.dev</a><a href="https://anenbuilds.com">anenbuilds.com ›</a></p>
+  <div class="row"><a class="pill magnet" href="https://anenbuilds.com">Start a project</a><a class="pill ghost magnet" href="https://linkedin.com/in/enisgjinii">LinkedIn</a><a class="pill ghost magnet" href="https://github.com/enisgjinii">GitHub</a></div>
 </section>
 </main>
 <footer>Designed and built by Enis Gjini in Kosovo. Animated with GSAP.</footer>
 
+<dialog id="look"></dialog>
+<dialog id="palette" aria-label="Search projects"><input placeholder="Jump to a project…" aria-label="Project name"><ul role="listbox"></ul></dialog>
+
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js"></script>
-<script>
-// Everything is readable without JavaScript; motion is layered on top.
-if (window.gsap && window.ScrollTrigger && window.SplitText) {
-  gsap.registerPlugin(ScrollTrigger, SplitText);
-  const mm = gsap.matchMedia();
-
-  mm.add('(prefers-reduced-motion: no-preference)', () => {
-    gsap.defaults({ ease: 'expo.out' });
-
-    const title = SplitText.create('.hero .line', { type: 'words,chars' });
-    gsap.timeline()
-      .from(title.chars, { yPercent: 60, opacity: 0, filter: 'blur(12px)', duration: 1.2, stagger: 0.025 })
-      .from('.hero .rise', { y: 36, opacity: 0, duration: 1.1, stagger: 0.12 }, '-=0.9');
-
-    gsap.fromTo('#device', { rotateX: 28, scale: 0.86 }, {
-      rotateX: 0, scale: 1, ease: 'none',
-      scrollTrigger: { trigger: '.stage', start: 'top bottom', end: 'top 12%', scrub: 0.6 },
-    });
-
-    const words = SplitText.create('#statement', { type: 'words' });
-    gsap.fromTo(words.words, { opacity: 0.16 }, {
-      opacity: 1, stagger: 0.1, ease: 'none',
-      scrollTrigger: { trigger: '#statement', start: 'top 78%', end: 'bottom 45%', scrub: true },
-    });
-
-    gsap.utils.toArray('.head, .end').forEach((el) => gsap.from(el.children, {
-      y: 50, opacity: 0, duration: 1.1, stagger: 0.12,
-      scrollTrigger: { trigger: el, start: 'top 80%' },
-    }));
-
-    gsap.set('.bento > div', { y: 60, opacity: 0 });
-    ScrollTrigger.batch('.bento > div', {
-      start: 'top 88%', once: true,
-      onEnter: (els) => gsap.to(els, { y: 0, opacity: 1, duration: 1, stagger: 0.1 }),
-    });
-
-    gsap.utils.toArray('[data-count]').forEach((el) => {
-      const state = { n: 0 };
-      gsap.to(state, {
-        n: Number(el.dataset.count), duration: 2, ease: 'power3.out',
-        onUpdate: () => { el.textContent = Math.round(state.n).toLocaleString('en-US'); },
-        scrollTrigger: { trigger: el, start: 'top 90%', once: true },
-      });
-    });
-  });
-
-  mm.add('(min-width: 900px) and (prefers-reduced-motion: no-preference)', () => {
-    document.documentElement.classList.add('js');
-    const scenes = gsap.utils.toArray('.scene');
-    gsap.set(scenes.slice(1), { autoAlpha: 0 });
-    const tl = gsap.timeline({
-      scrollTrigger: {
-        trigger: '.show', start: 'top top', end: () => '+=' + innerHeight * scenes.length,
-        pin: true, scrub: 0.6, invalidateOnRefresh: true,
-      },
-    });
-    scenes.slice(1).forEach((next, i) => {
-      const prev = scenes[i];
-      tl.to(prev.querySelector('.copy'), { y: -40, opacity: 0, duration: 0.4 }, '+=0.5')
-        .to(prev.querySelector('.window'), { scale: 0.9, duration: 0.6 }, '<')
-        .to(prev, { autoAlpha: 0, duration: 0.3 }, '<0.3')
-        .fromTo(next, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.3 }, '<')
-        .fromTo(next.querySelector('.copy'), { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5 }, '<')
-        .fromTo(next.querySelector('.window'), { xPercent: 12, scale: 1.06 }, { xPercent: 0, scale: 1, duration: 0.6 }, '<');
-    });
-    tl.to({}, { duration: 0.5 });
-    return () => document.documentElement.classList.remove('js');
-  });
-
-  addEventListener('load', () => ScrollTrigger.refresh());
-}
-</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/Flip.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

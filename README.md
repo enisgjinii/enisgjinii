@@ -6,11 +6,11 @@
 <a href="https://enisgjinii.github.io/enisgjinii/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-site-dark.svg?v=f8476600"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-site-light.svg?v=fbf9f33b" width="194" alt="Explore the site"></picture></a>
 <a href="https://anenbuilds.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-anen-dark.svg?v=e10907a8"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-anen-light.svg?v=4cd7a169" width="147" alt="ANEN Builds"></picture></a>
 <a href="https://linkedin.com/in/enisgjinii"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-in-dark.svg?v=86569c03"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-in-light.svg?v=9d78f201" width="119" alt="LinkedIn"></picture></a>
-<a href="mailto:hello@enis.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-mail-dark.svg?v=6a023bc8"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-mail-light.svg?v=1eee044a" width="119" alt="Email me"></picture></a>
+<a href="https://anenbuilds.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-start-dark.svg?v=d3feff98"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-start-light.svg?v=748a0c3b" width="185" alt="Start a project"></picture></a>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/stats-dark.svg?v=b59a4c41"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/stats-light.svg?v=cb964bcd" width="100%" alt="76 public repositories, 8,700+ contributions in the last 12 months, 25+ live sites and demos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/stats-dark.svg?v=3af5905e"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/stats-light.svg?v=56bd6517" width="100%" alt="76 public repositories, 8,700+ contributions in the last 12 months, 40+ projects shown"></picture>
 </p>
 
 <p align="center">
@@ -106,6 +106,33 @@
 </p>
 
 <p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/h-lab-dark.svg?v=c910e7a1"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/h-lab-light.svg?v=b476d84a" width="100%" alt="From the lab"></picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/enisgjinii/cuban-chain"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-cuban-chain-dark.svg?v=32dc72b5"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-cuban-chain-light.svg?v=18990bc2" width="32.8%" alt="Cuban Link: 3D chain with length and metals (Concept)"></picture></a>
+<a href="https://github.com/enisgjinii/3dscreenconfigurator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-3dscreenconfigurator-dark.svg?v=f7614a9f"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-3dscreenconfigurator-light.svg?v=117bbc09" width="32.8%" alt="Display Studio: Artwork on 3D display models (Concept)"></picture></a>
+<a href="https://github.com/enisgjinii/balcony-configurator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-balcony-configurator-dark.svg?v=451866bd"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-balcony-configurator-light.svg?v=1b8ebd5d" width="32.8%" alt="Balcony Planner: 3D balconies with live pricing (Concept)"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/enisgjinii/v0-furniture"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-v0-furniture-dark.svg?v=cd674e36"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-v0-furniture-light.svg?v=c38a1ba3" width="32.8%" alt="Furniture Builder: Configure a wardrobe in 3D (Concept)"></picture></a>
+<a href="https://github.com/enisgjinii/NAUGHTONE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-naughtone-dark.svg?v=df48f9fb"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-naughtone-light.svg?v=6c3c1fa8" width="32.8%" alt="NaughtOne: Office seating placed in 3D (Concept)"></picture></a>
+<a href="https://github.com/enisgjinii/box"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-box-dark.svg?v=893bdfc2"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-box-light.svg?v=33a86ef6" width="32.8%" alt="Glove Studio: 3D boxing glove presets (Concept)"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/enisgjinii/etsy-mug"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-etsy-mug-dark.svg?v=bda28903"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-etsy-mug-light.svg?v=8d3bc3c0" width="32.8%" alt="Mug Designer: 3D mug with print layout editor (Concept)"></picture></a>
+<a href="https://github.com/enisgjinii/claugo-3d-viewer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-claugo-3d-viewer-dark.svg?v=213555ab"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-claugo-3d-viewer-light.svg?v=1869d3da" width="32.8%" alt="CLAUGO Tote: 3D tote bag with colour options (Concept)"></picture></a>
+<a href="https://github.com/enisgjinii/spray-style-reveal"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-spray-style-reveal-dark.svg?v=6d7b4f00"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-spray-style-reveal-light.svg?v=ebbad0cf" width="32.8%" alt="Spray Reveal: Graffiti title reveal with drips (Concept)"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/enisgjinii/NOOCHIEVERSE-tool"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-noochieverse-tool-dark.svg?v=42ba2482"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-noochieverse-tool-light.svg?v=4467c799" width="32.8%" alt="Noochieverse: Interactive sneaker batch map (Concept)"></picture></a>
+<a href="https://github.com/enisgjinii/drilonlumi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-drilonlumi-dark.svg?v=e5f5356d"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/m-lab-drilonlumi-light.svg?v=87941e1f" width="32.8%" alt="Road Games: Three offline games for trips (Concept)"></picture></a>
+</p>
+
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/h-services-dark.svg?v=40d31a9c"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/h-services-light.svg?v=11d24182" width="100%" alt="What I do"></picture>
 </p>
 
@@ -148,5 +175,9 @@
 </p>
 
 <p align="center">
-<a href="mailto:hello@enis.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/contact-dark.svg?v=43eff272"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/contact-light.svg?v=b4e31122" width="100%" alt="Let's build something. Email hello@enis.dev"></picture></a>
+<a href="https://anenbuilds.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/contact-dark.svg?v=264989d4"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/contact-light.svg?v=df977683" width="100%" alt="Let's build something. Start a project at ANEN Builds"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://enisgjinii.github.io/enisgjinii/#library"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-all-dark.svg?v=28e5bb64"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-all-light.svg?v=1ef5507e" width="251" alt="Browse all 75 projects"></picture></a>
 </p>

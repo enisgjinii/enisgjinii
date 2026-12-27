@@ -1,0 +1,90 @@
+[
+ {
+  "repo": "cuban-chain",
+  "img": "lab-cuban-chain",
+  "title": "Cuban Link",
+  "line": "3D chain with length and metals",
+  "tech": "Next.js \u00b7 R3F",
+  "cat": "3D"
+ },
+ {
+  "repo": "3dscreenconfigurator",
+  "img": "lab-3dscreenconfigurator",
+  "title": "Display Studio",
+  "line": "Artwork on 3D display models",
+  "tech": "Vite \u00b7 R3F",
+  "cat": "3D"
+ },
+ {
+  "repo": "balcony-configurator",
+  "img": "lab-balcony-configurator",
+  "title": "Balcony Planner",
+  "line": "3D balconies with live pricing",
+  "tech": "Next.js \u00b7 R3F",
+  "cat": "3D"
+ },
+ {
+  "repo": "v0-furniture",
+  "img": "lab-v0-furniture",
+  "title": "Furniture Builder",
+  "line": "Configure a wardrobe in 3D",
+  "tech": "Next.js \u00b7 R3F",
+  "cat": "3D"
+ },
+ {
+  "repo": "NAUGHTONE",
+  "img": "lab-naughtone",
+  "title": "NaughtOne",
+  "line": "Office seating placed in 3D",
+  "tech": "Next.js \u00b7 Babylon.js",
+  "cat": "3D"
+ },
+ {
+  "repo": "box",
+  "img": "lab-box",
+  "title": "Glove Studio",
+  "line": "3D boxing glove presets",
+  "tech": "Next.js \u00b7 R3F",
+  "cat": "3D"
+ },
+ {
+  "repo": "etsy-mug",
+  "img": "lab-etsy-mug",
+  "title": "Mug Designer",
+  "line": "3D mug with print layout editor",
+  "tech": "Next.js",
+  "cat": "3D"
+ },
+ {
+  "repo": "claugo-3d-viewer",
+  "img": "lab-claugo-3d-viewer",
+  "title": "CLAUGO Tote",
+  "line": "3D tote bag with colour options",
+  "tech": "Vite \u00b7 R3F",
+  "cat": "3D"
+ },
+ {
+  "repo": "spray-style-reveal",
+  "img": "lab-spray-style-reveal",
+  "title": "Spray Reveal",
+  "line": "Graffiti title reveal with drips",
+  "tech": "Three.js \u00b7 GSAP",
+  "cat": "Web"
+ },
+ {
+  "repo": "NOOCHIEVERSE-tool",
+  "img": "lab-noochieverse-tool",
+  "title": "Noochieverse",
+  "line": "Interactive sneaker batch map",
+  "tech": "Next.js",
+  "cat": "Web"
+ },
+ {
+  "repo": "drilonlumi",
+  "img": "lab-drilonlumi",
+  "title": "Road Games",
+  "line": "Three offline games for trips",
+  "tech": "HTML \u00b7 JavaScript",
+  "cat": "Web"
+ }
+]
