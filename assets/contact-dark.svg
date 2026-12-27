@@ -13,8 +13,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Sego
 @keyframes blink{50%{opacity:.15}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs><filter id="bw" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/></filter></defs>
+<defs><clipPath id="round"><rect width="1200" height="380" rx="36"/></clipPath></defs><g clip-path="url(#round)">
 
-<rect width="1200" height="380" fill="#ffffff"/><g class="up"><text x="600" y="160" font-size="86" font-weight="800" letter-spacing="-3.87" text-anchor="middle" fill="#000000">Let’s build something.</text></g><g class=""><text x="600" y="222" font-size="26" font-weight="400" letter-spacing="-0.26" text-anchor="middle" fill="#000000">Have a product that doesn’t fit a template?</text></g><rect x="440" y="265" width="320" height="64" fill="#000000"/><g class=""><text x="600" y="306" font-size="26" font-weight="600" letter-spacing="-0.26" text-anchor="middle" fill="#ffffff">hello@enis.dev →</text></g>
-
+<rect width="1200" height="380" fill="#ffffff"/><g class="up"><text x="600" y="160" font-size="86" font-weight="800" letter-spacing="-3.87" text-anchor="middle" fill="#161617">Let’s build something.</text></g><g class=""><text x="600" y="222" font-size="26" font-weight="400" letter-spacing="-0.26" text-anchor="middle" fill="#161617">Have a product that doesn’t fit a template?</text></g><rect x="440" y="265" width="320" height="64" rx="32" fill="#161617"/><g class=""><text x="600" y="306" font-size="26" font-weight="600" letter-spacing="-0.26" text-anchor="middle" fill="#ffffff">hello@enis.dev →</text></g>
+</g>
 </svg>

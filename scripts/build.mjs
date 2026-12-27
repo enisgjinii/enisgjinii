@@ -10,8 +10,8 @@ fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out, { recursive: true });
 
 const themes = {
-  light: { bg: '#ffffff', ink: '#000000', sub: '#555555', line: '#d4d4d4' },
-  dark: { bg: '#000000', ink: '#ffffff', sub: '#a3a3a3', line: '#333333' },
+  light: { bg: '#f5f5f7', ink: '#000000', sub: '#1d1d1f', line: '#e3e3e6', page: '#ffffff' },
+  dark: { bg: '#161617', ink: '#ffffff', sub: '#f5f5f7', line: '#2c2c2e', page: '#000000' },
 };
 const R = 'https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets';
 const SITE = 'https://enisgjinii.github.io/enisgjinii/';
@@ -39,10 +39,10 @@ function save(name, w, h, label, draw, border = true) {
       path.join(out, `${name}-${mode}.svg`),
       `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}">
 <style>${css}</style>
-<defs><filter id="bw" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/></filter></defs>
+<defs><clipPath id="round"><rect width="${w}" height="${h}" rx="${Math.min(36, h / 2)}"/></clipPath></defs><g clip-path="url(#round)">
 ${border ? `<rect width="${w}" height="${h}" fill="${t.bg}"/>` : ''}
 ${draw(t)}
-${border ? `<rect x="1" y="1" width="${w - 2}" height="${h - 2}" fill="none" stroke="${t.line}" stroke-width="2"/>` : ''}
+</g>
 </svg>`,
     );
   }
@@ -50,9 +50,9 @@ ${border ? `<rect x="1" y="1" width="${w - 2}" height="${h - 2}" fill="none" str
 const text = (x, y, s, { size, fill, weight = 500, track = -0.01, anchor = 'start', cls = '' }) =>
   `<g class="${cls}"><text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" letter-spacing="${(size * track).toFixed(2)}" text-anchor="${anchor}" fill="${fill}">${esc(s)}</text></g>`;
 const caps = (x, y, s, fill, o = {}) => text(x, y, s.toUpperCase(), { size: 17, weight: 600, track: 0.18, fill, ...o });
-const zoom = { gkau: 1.24, soderbloom: 1.05 };
+const zoom = { mimic: 1.02, gkau: 1.24, soderbloom: 1.05 };
 const image = (name, x, y, w, h) =>
-  `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" overflow="hidden"><image x="${(w - w * (zoom[name] || 1)) / 2}" width="${w * (zoom[name] || 1)}" height="${h * (zoom[name] || 1)}" preserveAspectRatio="xMidYMin slice" filter="url(#bw)" href="data:image/jpeg;base64,${fs.readFileSync(path.join(root, 'docs/img', `${name}.jpg`)).toString('base64')}"/></svg>`;
+  `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" overflow="hidden"><image x="${(w - w * (zoom[name] || 1)) / 2}" y="${name === 'mimic' ? -h * 0.01 : 0}" width="${w * (zoom[name] || 1)}" height="${h * (zoom[name] || 1)}" preserveAspectRatio="xMidYMin slice" href="data:image/jpeg;base64,${fs.readFileSync(path.join(root, 'docs/img', `${name}.jpg`)).toString('base64')}"/></svg>`;
 
 // --- README blocks ----------------------------------------------------------
 const md = [];
@@ -63,31 +63,28 @@ const pic = (n, alt, width, href) => {
 const row = (...items) => md.push(`<p align="center">\n${items.join('\n')}\n</p>\n`);
 
 function heading(id, number, title, note) {
-  save(`h-${id}`, 1200, 150, `${title}. ${note}`, (t) =>
-    [
-      caps(0, 40, number, t.sub),
-      text(0, 108, title, { size: 58, fill: t.ink, weight: 700, track: -0.035, cls: 'up' }),
-      text(1200, 108, note, { size: 20, fill: t.sub, anchor: 'end' }),
-      `<path d="M0 138H1200" stroke="${t.ink}" stroke-width="2"/>`,
-    ].join(''), false);
+  save(`h-${id}`, 1200, 190, `${title}. ${note}`, (t) =>
+    text(600, 108, `${title}.`, { size: 68, fill: t.ink, weight: 700, track: -0.04, anchor: 'middle', cls: 'up' }) +
+    text(600, 160, note, { size: 27, fill: t.ink, weight: 400, anchor: 'middle' }), false);
   row(pic(`h-${id}`, title, '100%'));
 }
 
 // Hero
-save('hero', 1200, 620, 'Enis Gjini. Complex products, made simple.', (t) =>
-  [
-    caps(56, 70, 'Enis Gjini', t.ink),
-    caps(1144, 70, 'Kosovo · Working worldwide', t.sub, { anchor: 'end' }),
-    text(52, 270, 'Complex products.', { size: 124, fill: t.ink, weight: 800, track: -0.05, cls: 'up' }),
-    `<g class="up d1"><text x="52" y="405" font-size="124" font-weight="800" letter-spacing="-6.2" fill="${t.sub}">Made simple.</text></g>`,
-    `<path d="M56 468H1144" stroke="${t.ink}" stroke-width="2"/>`,
-    text(56, 522, 'Full-stack engineer and founder of ANEN Builds.', { size: 27, fill: t.ink, cls: 'up d2' }),
-    text(56, 562, '3D configurators, commerce platforms, business software and AI tools.', { size: 24, fill: t.sub, weight: 400, cls: 'up d3' }),
-    `<circle class="blink" cx="1138" cy="516" r="7" fill="${t.ink}"/>`,
-    text(1118, 524, 'Open to select projects', { size: 21, fill: t.ink, anchor: 'end' }),
-  ].join(''));
+save('hero', 1200, 600, 'Enis Gjini. Complex products, made simple.', (t) =>
+  text(600, 112, 'Enis Gjini', { size: 30, fill: t.ink, weight: 600, anchor: 'middle', cls: 'up' }) +
+  text(600, 272, 'Complex products.', { size: 112, fill: t.ink, weight: 700, track: -0.045, anchor: 'middle', cls: 'up d1' }) +
+  text(600, 392, 'Made simple.', { size: 112, fill: t.ink, weight: 700, track: -0.045, anchor: 'middle', cls: 'up d2' }) +
+  text(600, 470, 'Full-stack engineer and founder of ANEN Builds.', { size: 29, fill: t.ink, weight: 400, anchor: 'middle', cls: 'up d3' }) +
+  text(600, 514, 'Based in Kosovo. Working worldwide.', { size: 29, fill: t.ink, weight: 400, anchor: 'middle', cls: 'up d3' }));
 row(pic('hero', 'Enis Gjini. Complex products, made simple. Full-stack engineer and founder of ANEN Builds.', '100%', SITE));
-md.push(`<p align="center">\n<a href="${SITE}"><b>Interactive site</b></a> &nbsp;·&nbsp; <a href="https://anenbuilds.com">ANEN Builds</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/enisgjinii">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hello@enis.dev">hello@enis.dev</a>\n</p>\n`);
+function button(id, label, href, primary) {
+  const w = Math.round(label.length * 9.4 + 44);
+  save(`b-${id}`, w, 40, label, (t) =>
+    `<rect x="1" y="1" width="${w - 2}" height="38" rx="19" fill="${primary ? t.ink : t.page}" stroke="${t.ink}" stroke-width="1.5"/>` +
+    text(w / 2, 26, label, { size: 16, fill: primary ? t.page : t.ink, weight: 500, track: 0, anchor: 'middle' }), false);
+  return pic(`b-${id}`, label, String(w), href);
+}
+row(button('site', 'Explore the site', SITE, true), button('anen', 'ANEN Builds', 'https://anenbuilds.com'), button('in', 'LinkedIn', 'https://linkedin.com/in/enisgjinii'), button('mail', 'Email me', 'mailto:hello@enis.dev'));
 
 save('stats', 1200, 200, '76 public repositories, 8,700+ contributions in a year, 25+ live demos and sites', (t) =>
   [['76', 'Public repositories'], ['8,700+', 'Contributions · 12 months'], ['25+', 'Live sites and demos'], ['6', 'Services, one engineer']]
@@ -102,14 +99,14 @@ save('marquee', 1200, 150, 'Technology: TypeScript, React, Next.js, Three.js and
     return `<g class="marquee ${cls}">${one(0)}${one(1600)}${one(3200)}</g>`;
   };
   return strip(['TypeScript', 'React', 'Next.js', 'Three.js', 'React Three Fiber', 'Node.js', 'PHP', 'Laravel', 'Shopify', 'Supabase'], 62, 32, t.ink, '') +
-    strip(['PostgreSQL', 'MySQL', 'Expo', 'Astro', 'Babylon.js', 'WebGL', 'Liquid', 'Docker', 'Playwright', 'Blender', 'GSAP'], 115, 32, t.sub, 'back');
+    strip(['PostgreSQL', 'MySQL', 'Expo', 'Astro', 'Babylon.js', 'WebGL', 'Liquid', 'Docker', 'Playwright', 'Blender', 'GSAP'], 115, 32, t.ink, 'back');
 });
 row(pic('marquee', 'TypeScript, React, Next.js, Three.js, Node.js, PHP, Laravel, Shopify, Supabase and more', '100%'));
 
 // Featured
 heading('featured', '01', 'Featured', 'The flagship configurator');
 save('feature', 1200, 908, 'Project Mimic, a 3D glass door configurator', (t) =>
-  image('mimic', 2, 2, 1196, 748) + `<path d="M0 750H1200" stroke="${t.line}" stroke-width="2"/>` +
+  image('mimic', 2, 2, 1196, 748) +
   text(40, 822, 'Project Mimic', { size: 48, fill: t.ink, weight: 800, track: -0.035, cls: 'up' }) +
   text(40, 870, '3D glass doors and windows: live pricing, PDF quotes, admin and Wix checkout.', { size: 23, fill: t.sub, weight: 400 }) +
   caps(1160, 812, 'View code →', t.ink, { anchor: 'end' }));
@@ -158,7 +155,7 @@ function cards(list) {
   for (let i = 0; i < list.length; i += 2) {
     row(...list.slice(i, i + 2).map(([id, title, line, tech, kind, href]) => {
       save(`c-${id}`, 600, 500, `${title}: ${line}`, (t) =>
-        image(id, 2, 2, 596, 372) + `<path d="M0 374H600" stroke="${t.line}" stroke-width="2"/>` +
+        image(id, 2, 2, 596, 372) +
         text(26, 420, title, { size: 31, fill: t.ink, weight: 700, track: -0.025 }) +
         text(26, 450, line, { size: 19, fill: t.sub, weight: 400 }) +
         caps(26, 480, tech, t.sub, { size: 12 }) +
@@ -171,7 +168,7 @@ function minis(list) {
   for (let i = 0; i < list.length; i += 3) {
     row(...list.slice(i, i + 3).map(([id, title, line, kind, href]) => {
       save(`m-${id}`, 400, 360, `${title}: ${line}`, (t) =>
-        image(id, 2, 2, 396, 248) + `<path d="M0 250H400" stroke="${t.line}" stroke-width="2"/>` +
+        image(id, 2, 2, 396, 248) +
         text(20, 290, title, { size: 25, fill: t.ink, weight: 700, track: -0.02 }) +
         text(20, 317, line, { size: 17, fill: t.sub, weight: 400 }) +
         caps(20, 343, `${kind} →`, t.ink, { size: 11 }));
@@ -223,8 +220,9 @@ row(pic('process', '1 Understand, 2 Design, 3 Build, 4 Ship', '100%'));
 
 heading('index', '08', 'Everything else', 'The full list');
 const repo = (n) => `${GH}/${n}`;
+let pill = 0;
 const table = (title, rows) =>
-  `<details>\n<summary><b>${title}</b> (${rows.length})</summary>\n<br>\n\n| Project | What it is | Built with |\n| :-- | :-- | :-- |\n${rows.map(([n, w, s, u]) => `| ${u ? `[${n}](${u})` : n} | ${w} | ${s} |`).join('\n')}\n\n</details>\n`;
+  `<p align="center"><b>${title}</b></p>\n<p align="center">\n${rows.map(([n, , , u]) => button(`x${pill++}`, n, u || undefined)).join('\n')}\n</p>\n`;
 md.push(table('Tools and automation', [
   ['Google Maps scraper', 'Self-hosted lead scraper with dashboard', 'Playwright, Express, TypeScript', repo('google-maps-scraper')],
   ['Finance app', 'Private finance platform: web, mobile, MCP', 'React, Expo, Supabase', repo('finance-app')],
@@ -248,7 +246,7 @@ save('contact', 1200, 380, "Let's build something. hello@enis.dev", (t) =>
   `<rect width="1200" height="380" fill="${t.ink}"/>` +
   text(600, 160, 'Let’s build something.', { size: 86, fill: t.bg, weight: 800, track: -0.045, anchor: 'middle', cls: 'up' }) +
   text(600, 222, 'Have a product that doesn’t fit a template?', { size: 26, fill: t.bg, weight: 400, anchor: 'middle' }) +
-  `<rect x="440" y="265" width="320" height="64" fill="${t.bg}"/>` +
+  `<rect x="440" y="265" width="320" height="64" rx="32" fill="${t.bg}"/>` +
   text(600, 306, 'hello@enis.dev →', { size: 26, fill: t.ink, weight: 600, anchor: 'middle' }), false);
 row(pic('contact', "Let's build something. Email hello@enis.dev", '100%', 'mailto:hello@enis.dev'));
 

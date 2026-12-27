@@ -3,7 +3,10 @@
 </p>
 
 <p align="center">
-<a href="https://enisgjinii.github.io/enisgjinii/"><b>Interactive site</b></a> &nbsp;·&nbsp; <a href="https://anenbuilds.com">ANEN Builds</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/enisgjinii">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hello@enis.dev">hello@enis.dev</a>
+<a href="https://enisgjinii.github.io/enisgjinii/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-site-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-site-light.svg" width="194" alt="Explore the site"></picture></a>
+<a href="https://anenbuilds.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-anen-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-anen-light.svg" width="147" alt="ANEN Builds"></picture></a>
+<a href="https://linkedin.com/in/enisgjinii"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-in-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-in-light.svg" width="119" alt="LinkedIn"></picture></a>
+<a href="mailto:hello@enis.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-mail-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-mail-light.svg" width="119" alt="Email me"></picture></a>
 </p>
 
 <p align="center">
@@ -122,37 +125,27 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/h-index-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/h-index-light.svg" width="100%" alt="Everything else"></picture>
 </p>
 
-<details>
-<summary><b>Tools and automation</b> (6)</summary>
-<br>
+<p align="center"><b>Tools and automation</b></p>
+<p align="center">
+<a href="https://github.com/enisgjinii/google-maps-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x0-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x0-light.svg" width="223" alt="Google Maps scraper"></picture></a>
+<a href="https://github.com/enisgjinii/finance-app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x1-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x1-light.svg" width="147" alt="Finance app"></picture></a>
+<a href="https://github.com/enisgjinii/salonza-demo-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x2-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x2-light.svg" width="223" alt="Salonza demo studio"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x3-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x3-light.svg" width="110" alt="FivSync"></picture>
+<a href="https://github.com/enisgjinii/fiverr-conversation-extractor-1.0.3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x4-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x4-light.svg" width="251" alt="Conversation extractor"></picture></a>
+<a href="https://github.com/enisgjinii/Configure3D"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x5-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x5-light.svg" width="147" alt="Configure3D"></picture></a>
+</p>
 
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| [Google Maps scraper](https://github.com/enisgjinii/google-maps-scraper) | Self-hosted lead scraper with dashboard | Playwright, Express, TypeScript |
-| [Finance app](https://github.com/enisgjinii/finance-app) | Private finance platform: web, mobile, MCP | React, Expo, Supabase |
-| [Salonza demo studio](https://github.com/enisgjinii/salonza-demo-studio) | Automated product demo videos | Remotion, Playwright |
-| FivSync | Chrome extension that exports Fiverr chats | Firebase, Stripe |
-| [Conversation extractor](https://github.com/enisgjinii/fiverr-conversation-extractor-1.0.3) | Local-first Fiverr conversation capture | Chrome extension, TypeScript |
-| [Configure3D](https://github.com/enisgjinii/Configure3D) | Shopify app for 3D product configuration | React Router, Prisma |
-
-</details>
-
-<details>
-<summary><b>More 3D and storefront work</b> (8)</summary>
-<br>
-
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| [CLAUGO viewer](https://github.com/enisgjinii/claugo-3d-viewer) | 3D viewer for a tote bag (concept) | React Three Fiber |
-| [Glassique](https://github.com/enisgjinii/glassique-wix) | Wix Studio storefront for glass doors | Wix Studio, Velo |
-| [STACKD extension](https://github.com/enisgjinii/stackd-configurator) | Theme extension for a 3D configurator | Shopify, React |
-| [Furniture 3D](https://github.com/enisgjinii/v0-furniture) | Design and order furniture | TypeScript |
-| [AR.js studio](https://github.com/enisgjinii/AR.js-Studio) | Web AR scene | AR.js |
-| [PackTHC](https://github.com/enisgjinii/packthc-new-hyper) | Shopify theme | Liquid |
-| [GazeboMate](https://github.com/enisgjinii/GazeboMate---The-Hills-old--) | Shopify theme (earlier version) | Liquid |
-| [TheStitch](https://github.com/enisgjinii/THESTITCH) | WordPress themes and plugins | PHP, JavaScript |
-
-</details>
+<p align="center"><b>More 3D and storefront work</b></p>
+<p align="center">
+<a href="https://github.com/enisgjinii/claugo-3d-viewer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x6-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x6-light.svg" width="166" alt="CLAUGO viewer"></picture></a>
+<a href="https://github.com/enisgjinii/glassique-wix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x7-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x7-light.svg" width="129" alt="Glassique"></picture></a>
+<a href="https://github.com/enisgjinii/stackd-configurator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x8-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x8-light.svg" width="194" alt="STACKD extension"></picture></a>
+<a href="https://github.com/enisgjinii/v0-furniture"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x9-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x9-light.svg" width="157" alt="Furniture 3D"></picture></a>
+<a href="https://github.com/enisgjinii/AR.js-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x10-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x10-light.svg" width="157" alt="AR.js studio"></picture></a>
+<a href="https://github.com/enisgjinii/packthc-new-hyper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x11-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x11-light.svg" width="110" alt="PackTHC"></picture></a>
+<a href="https://github.com/enisgjinii/GazeboMate---The-Hills-old--"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x12-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x12-light.svg" width="138" alt="GazeboMate"></picture></a>
+<a href="https://github.com/enisgjinii/THESTITCH"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x13-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/b-x13-light.svg" width="129" alt="TheStitch"></picture></a>
+</p>
 
 <p align="center">
 <a href="mailto:hello@enis.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/contact-dark.svg"><img src="https://raw.githubusercontent.com/enisgjinii/enisgjinii/main/assets/contact-light.svg" width="100%" alt="Let's build something. Email hello@enis.dev"></picture></a>
