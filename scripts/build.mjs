@@ -1,5 +1,6 @@
 // Builds the whole profile: black-and-white SVGs in /assets (light + dark) and README.md.
 //   node scripts/build.mjs
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -250,5 +251,7 @@ save('contact', 1200, 380, "Let's build something. hello@enis.dev", (t) =>
   text(600, 306, 'hello@enis.dev →', { size: 26, fill: t.ink, weight: 600, anchor: 'middle' }), false);
 row(pic('contact', "Let's build something. Email hello@enis.dev", '100%', 'mailto:hello@enis.dev'));
 
-fs.writeFileSync(path.join(root, 'README.md'), md.join('\n'));
+// Version each image URL by content, so GitHub and browsers never show stale art.
+const stamp = (file) => createHash('sha1').update(fs.readFileSync(path.join(out, file))).digest('hex').slice(0, 8);
+fs.writeFileSync(path.join(root, 'README.md'), md.join('\n').replace(/\/assets\/([\w-]+\.svg)/g, (m, f) => `${m}?v=${stamp(f)}`));
 console.log(`built ${fs.readdirSync(out).length} assets`);
